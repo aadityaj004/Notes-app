@@ -1,7 +1,7 @@
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
-
+To Read the full project report please open Notes App - Full Project Report.pdf i have uploaded it along with the code
 ## Get started
 
 1. Install dependencies
