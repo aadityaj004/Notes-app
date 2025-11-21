@@ -2,6 +2,7 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 To Read the full project report please open Notes App - Full Project Report.pdf i have uploaded it along with the code
+The apk link to my project is https://expo.dev/accounts/aadsj04/projects/my-notes-app/builds/869d59bb-538e-4a50-80a1-69af8ac79bf3
 ## Get started
 
 1. Install dependencies
